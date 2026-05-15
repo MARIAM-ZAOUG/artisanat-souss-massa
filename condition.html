@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conditions d'accès</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="index.css"> 
+<link rel="stylesheet" href="services.css"> 
+<style>
+
+:root{
+    --primary:#b38b4d;
+    --dark:#2c3e50;
+    --bg:#f5f5f5;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:var(--bg);
+    padding-top:1px;
+}
+
+.container{
+    max-width:900px;
+    margin:130px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:var(--dark);
+}
+
+.condition{
+    display:flex;
+    align-items:center;
+    margin-bottom:20px;
+    padding:15px;
+    background:#fafafa;
+    border-left:5px solid var(--primary);
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.condition:hover{
+    transform:translateX(5px);
+}
+
+.condition i{
+    margin-right:15px;
+    color:var(--primary);
+    font-size:20px;
+}
+
+.section-title{
+    margin-top:30px;
+    margin-bottom:15px;
+    font-weight:bold;
+    color:var(--dark);
+}
+
+</style>
+
+</head>
+
+<body>
+
+    
+
+    <header id="navbar">
+
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+
+        <nav>
+
+            <a href="index.html">Accueil</a>
+
+            <a href="A propos.html">A propos</a>
+
+            <div class="nav-item-dropdown">
+
+                <a href="services.html">
+                    Services <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li><a href="cartes.html">Cartes et Attestations</a></li>
+
+                    <li><a href="Formation et Appui.html">Formation et Appui</a></li>
+
+                    <li><a href="Registre National.html">Registre National (RNA)</a></li>
+
+                    <li><a href="label.html">Label et Qualité</a></li>
+
+                    <li><a href="Appui.html">Appui aux Coopératives</a></li>
+
+                    <li><a href="participation.html">Participation aux foires</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="nav-item-dropdown">
+
+                <a href="formation.html" class="activeEEE">
+                    Formations <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li class="has-submenu">
+
+                        <a href="#">
+                            Formation Apprentissage
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+
+                        <ul class="sub-menu-side">
+
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="partenariats.html">
+                            Partenariats Professionnels
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <a href="galerie.html">Galerie</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+<div class="container">
+
+<h1>Conditions d'accès</h1>
+
+<div class="section-title">Conditions générales</div>
+
+<div class="condition">
+<i class="fas fa-user"></i>
+<span>Être âgé de 15 ans minimum</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-id-card"></i>
+<span>Posséder une carte d’identité nationale (CIN)</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-lightbulb"></i>
+<span>Avoir une motivation pour apprendre un métier artisanal</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-file"></i>
+<span>Remplir le formulaire de pré-inscription en ligne</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-comments"></i>
+<span>Passer un entretien de sélection si nécessaire</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-check"></i>
+<span>Respecter le règlement interne du centre</span>
+</div>
+
+<div class="section-title">Conditions académiques</div>
+
+<div class="condition">
+<i class="fas fa-school"></i>
+<span>Avoir au minimum un niveau scolaire collège ou équivalent</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-certificate"></i>
+<span>Présenter les diplômes ou attestations disponibles</span>
+</div>
+
+<div class="section-title">Documents à fournir</div>
+
+<div class="condition">
+<i class="fas fa-file-alt"></i>
+<span>Copie de la CIN</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-image"></i>
+<span>Photo d’identité récente</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-file-pdf"></i>
+<span>Curriculum Vitae (CV)</span>
+</div>
+
+<div class="condition">
+<i class="fas fa-graduation-cap"></i>
+<span>Copies des diplômes ou certificats</span>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+:root {
+    --brown: #5D4037;
+    --green: #2E7D32;
+    --blue: #1976D2;
+    --white: #FFFFFF;
+    --black: #1A1A1A;
+    --primary: #b38b4d;
+
+}
+
+body {
+    background-color: #fcfcfc;
+    color: var(--black);
+    line-height: 1.8;
+}
+nav a.activeE{
+            color:var(--primary);
+        }
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.about-hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('image/bij.jpeg');
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    text-align: center;
+}
+
+.president-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+    align-items: center;
+    background: var(--white);
+    padding: 40px;
+    border-left: 8px solid var(--brown);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.president-grid {
+    display: flex;
+    align-items: center; 
+    gap: 40px; 
+    margin-top: 50px;
+}
+
+.pres-img img {
+    width: 300px; 
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.value-card {
+    background: var(--white);
+    padding: 40px 25px;
+    text-align: center;
+    border-top: 5px solid var(--blue);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.value-card i {
+    font-size: 35px;
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.info-block {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+.info-block h3 {
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+.stats-bar {
+    background-color: var(--brown);
+    color: var(--white);
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 0;
+    flex-wrap: wrap;
+}
+
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

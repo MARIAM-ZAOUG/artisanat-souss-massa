@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formations - Chambre d’Artisanat Souss Massa</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css"> 
+    <link rel="stylesheet" href="services.css"> 
+    
+    <style>
+
+        :root {
+            --blue: #2f5f8f;
+            --green: #3a7d44;
+            --red: #b04a4a;
+            --brown: #7a5c3e;
+            --black: #222;
+            --white: #fff;
+            --bg: #f5f5f5;
+            --primary: #b38b4d;
+            --secondary: #2c3e50;
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background:var(--bg);
+            padding-top:110px;
+        }
+
+       
+
+        header{
+            position: fixed;
+            top:0;
+            left:0;
+            width:100%;
+            background: var(--white);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 50px;
+            transition:0.3s;
+            z-index:1000;
+            box-shadow:0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+        }
+
+        .logo img{
+            height:80px;
+            width:90px;
+            border-radius:70px;
+            object-fit:cover;
+        }
+
+        nav{
+            display:flex;
+            align-items:center;
+        }
+
+        nav a{
+            margin:0 15px;
+            text-decoration:none;
+            color:var(--black);
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:var(--green);
+        }
+        
+
+        nav a.activeEEE{
+            color:var(--primary);
+        }
+        
+
+        .nav-item-dropdown{
+            position:relative;
+        }
+
+        .dropdown-menu{
+            position:absolute;
+            top:100%;
+            left:0;
+            background:white;
+            min-width:240px;
+            list-style:none;
+            padding:0;
+            margin:0;
+            display:none;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            border-top:3px solid var(--primary);
+        }
+
+        .nav-item-dropdown:hover .dropdown-menu{
+            display:block;
+        }
+
+        .dropdown-menu li{
+            position:relative;
+            border-bottom:1px solid #eee;
+        }
+
+        .dropdown-menu li a{
+            display:flex;
+            justify-content:space-between;
+            padding:12px 20px;
+            margin:0;
+            font-size:14px;
+            color:#333;
+        }
+
+        .dropdown-menu li a:hover{
+            background:#f7f7f7;
+            color:var(--primary);
+        }
+
+        .sub-menu-side{
+            position:absolute;
+            left:80%;
+            top:0;
+            background:white;
+            min-width:220px;
+            display:none;
+            list-style:none;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .has-submenu:hover .sub-menu-side{
+            display:block;
+        }
+
+
+        .hero-section{
+            background:
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&q=80&w=1470');
+
+            background-size:cover;
+            background-position:center;
+            color:white;
+            text-align:center;
+            padding:120px 20px;
+        }
+
+        .hero-section h1{
+            font-size:55px;
+            margin-bottom:20px;
+        }
+
+        .hero-section p{
+            font-size:22px;
+        }
+
+
+        .container{
+            max-width:1200px;
+            margin:60px auto;
+            padding:0 20px;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .section-title h2{
+            font-size:38px;
+            color:var(--secondary);
+        }
+
+        .underline{
+            width:80px;
+            height:4px;
+            background:var(--primary);
+            margin:10px auto;
+        }
+
+        .formation-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:white;
+            padding:40px 30px;
+            border-radius:12px;
+            text-align:center;
+            transition:0.3s;
+            box-shadow:0 10px 20px rgba(0,0,0,0.05);
+            border:1px solid #eee;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card i{
+            font-size:50px;
+            color:var(--primary);
+            margin-bottom:20px;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:var(--secondary);
+        }
+
+        .card p{
+            font-size:15px;
+            color:#666;
+            margin-bottom:25px;
+            line-height:1.7;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 25px;
+            background:var(--primary);
+            color:white;
+            border-radius:5px;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#96733d;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:var(--secondary);
+            color:white;
+            text-align:center;
+            padding:30px 0;
+            margin-top:50px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    
+
+    <header id="navbar">
+
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+
+        <nav>
+
+            <a href="index.html">Accueil</a>
+
+            <a href="A propos.html">A propos</a>
+
+            <div class="nav-item-dropdown">
+
+                <a href="services.html">
+                    Services <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li><a href="cartes.html">Cartes et Attestations</a></li>
+
+                    <li><a href="Formation et Appui.html">Formation et Appui</a></li>
+
+                    <li><a href="Registre National.html">Registre National (RNA)</a></li>
+
+                    <li><a href="label.html">Label et Qualité</a></li>
+
+                    <li><a href="Appui.html">Appui aux Coopératives</a></li>
+
+                    <li><a href="participation.html">Participation aux foires</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="nav-item-dropdown">
+
+                <a href="formation.html" class="activeEEE">
+                    Formations <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li class="has-submenu">
+
+                        <a href="#">
+                            Formation Apprentissage
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+
+                        <ul class="sub-menu-side">
+
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="partenariats.html">
+                            Partenariats Professionnels
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <a href="galerie.html">Galerie</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+
+        <h1>Formation & Perfectionnement</h1>
+
+        <p>
+            Investir dans le capital humain pour un artisanat moderne et compétitif.
+        </p>
+
+    </section>
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Nos Programmes</h2>
+
+            <div class="underline"></div>
+
+        </div>
+
+        <div class="formation-grid">
+
+            <div class="card">
+
+                <i class="fas fa-user-tie"></i>
+
+                <h3>Apprentissage</h3>
+
+                <p>
+                    Formation pratique destinée aux jeunes souhaitant apprendre un métier d'artisanat.
+                </p>
+
+                <a href="#" class="btn">
+                    Voir les détails
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fas fa-certificate"></i>
+
+                <h3>Formation Continue</h3>
+
+                <p>
+                    Sessions de perfectionnement pour les artisans déjà installés afin de maîtriser de nouvelles techniques.
+                </p>
+
+                <a href="#" class="btn">
+                    Consulter le planning
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fas fa-university"></i>
+
+                <h3>Diplômes & Titres</h3>
+
+                <p>
+                    Accompagnement pour l'obtention de diplômes reconnus par l'État.
+                </p>
+
+                <a href="#" class="btn">
+                    S'informer
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <p>
+            © 2024 Chambre d'Artisanat Souss Massa.
+            Tous droits réservés.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

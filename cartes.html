@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartes et Attestations - Chambre d'Artisanat Souss Massa</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="services.css">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .admin-section { padding: 60px 0; }
+        .doc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .doc-card { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-top: 5px solid #d4a373; }
+        .doc-card h2 { color: #2c3e50; margin-bottom: 20px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px; }
+        .doc-card h2 i { color: #d4a373; }
+        .requirement-list { list-style: none; padding: 0; }
+        .requirement-list li { padding: 10px 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 10px; font-size: 0.95rem; }
+        .requirement-list li i { color: #27ae60; font-size: 0.8rem; }
+        .info-alert { background: #e3f2fd; border-left: 5px solid #2196f3; padding: 15px; margin-top: 20px; border-radius: 4px; font-size: 0.9rem; }
+       
+        .mar p{
+            margin-top: 70px;
+
+        }
+    </style>
+</head><body>
+
+    <header id="navbar">
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="A propos.html">A propos</a>
+            <div class="nav-item-dropdown">
+                <a href="services.html" class="active">Services <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+    <a href="cartes.html">Cartes et Attestations</a>
+    <a href="Formation et Appui.html">Formation et Appui</a>
+    <a href="Registre National.html">Registre National (RNA)</a>
+     <a href="label.html">
+                    Label et Qualité
+                </a>
+ 
+    <a href="Appui.html">Appui aux Coopératives</a> 
+    <a href="participation.html">Participation aux foires</a>
+</div>
+            </div>
+            <div class="nav-item-dropdown">
+                <a href="formation.html" class="active">Formations <i class="fas fa-chevron-down"></i></a>
+                
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href=""> <i class="fas fa-chevron-left"></i> Formation par Apprentissage</a>
+                        <ul class="sub-menu-side">
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="partenariats.html">Partenariats Formations Professionnelles</a></li>
+                </ul>
+            </div>
+
+
+            <a href="galerie.html">Galerie</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="services-container container">
+        <div class="services-intro">
+            <h1>Cartes et Attestations</h1>
+            <p>Toutes les informations nécessaires pour l'obtention de vos documents professionnels.</p>
+        </div>
+
+        <div class="doc-grid">
+            <!-- بطاقة الحرفي -->
+            <div class="doc-card">
+                <h2><i class="fas fa-id-badge"></i> Carte d'Artisan</h2>
+                <p>La carte d'artisan est un document officiel qui prouve votre statut professionnel et vous permet de bénéficier de plusieurs avantages.</p>
+                <ul class="requirement-list">
+                    <li><i class="fas fa-check"></i> Copie de la CIN</li>
+                    <li><i class="fas fa-check"></i> 2 Photos d'identité</li>
+                    <li><i class="fas fa-check"></i> Formulaire de demande rempli</li>
+                    <li><i class="fas fa-check"></i> Justificatif d'activité (Certificat de travail ou autre)</li>
+                </ul>
+                <div class="info-alert">
+                    <strong>Avantage :</strong> Accès à l'AMO, participation aux foires, et réductions sur les formations.
+                </div>
+            </div>
+
+            <!-- الشواهد الإدارية -->
+            <div class="doc-card">
+                <h2><i class="fas fa-file-contract"></i> Attestations d'activité</h2>
+                <p>Documents délivrés pour justifier votre expérience ou votre inscription au registre de la chambre.</p>
+                <ul class="requirement-list">
+                    <li><i class="fas fa-check"></i> Attestation d'inscription</li>
+                    <li><i class="fas fa-check"></i> Attestation d'exercice professionnel</li>
+                    <li><i class="fas fa-check"></i> Certificat d'origine (pour l'export)</li>
+                </ul>
+                <div class="info-alert">
+                    <strong>Délai :</strong> Délivrance immédiate ou sous 24h selon le type de document.
+                </div>
+            </div>
+        </div>
+
+       
+        <div style="margin-top: 50px; text-align: center; background: #f9f9f9; padding: 40px; border-radius: 15px;" class="mar">
+            <h3>Vous avez besoin d'aide pour votre dossier ?</h3>
+            <p>Nos conseillers sont à votre disposition au siège de la chambre à Agadir ou dans nos annexes.</p>
+            <a href="contact.html" class="btn-view" style="display: inline-block; text-decoration: none; margin-top: 20px;">Contactez-nous</a>
+        </div>
+    </section>
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section about">
+            <img src="image/logo.jpeg" alt="Chambre Artisanat" class="footer-logo"> <p> La Chambre Artisanale de la Région Souss-Massa est une institution publique au service de l'artisan. Elle vise à développer le secteur et à préserver le patrimoine culturel.</p>
+           
+        </div>
+
+        <div class="footer-section links">
+            <h3>Liens Utiles</h3>
+            <ul>
+                <li><a href="https://mtaess.gov.ma/fr/artisanat/strategie-de-lartisanat/" target="_blank">Stratégie Nationale</a></li>
+                <li><a href="https://www.soussmassa.ma/fr/chambre-d%E2%80%99artisanat" target="_blank">Région Souss Massa</a></li>
+                <li><a href="https://carfm.ma/?lang=fr" target="_blank">CARFM</a></li>
+                <li><a href="#">Annuaire des Artisans</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section contact">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Avenue Mohammed V, Agadir, Maroc</p>
+            <p><i class="fas fa-phone"></i> +212 528 84 00 00</p>
+            <p><i class="fas fa-envelope"></i> contact@chambre-artisanat.ma</p>
+             <div class="social-links">
+                <a href="https://www.facebook.com/CA.RegionSoussMassa/" target="_blank">
+    <i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://www.instagram.com/chambre_artisanat_souss_massa?igsh=MWtwbjZtZDhhNWJwdg==" target="_blank">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.youtube.com/@nom_de_la_chaine" target="_blank">
+    <i class="fab fa-youtube"></i>
+</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Chambre d'Artisanat Souss Massa - Tous droits réservés.</p>
+    </div>
+</footer>
+</body>
+</html>

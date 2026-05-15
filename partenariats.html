@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partenariats de Formation Professionnels</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="services.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+:root{
+    --primary:#b38b4d;
+    --dark:#2c3e50;
+    --bg:#f5f5f5;
+}
+
+body{
+
+    font-family:'Segoe UI', sans-serif;
+    background:var(--bg);
+    padding-top:1px;
+}
+.heroO {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(image/Partenaires.webp);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+  
+    padding: 200px 20px; 
+    min-height: 400px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroO h1 {
+    font-size: 55px;
+    margin: 0; 
+    padding: 0;
+}
+
+.heroO p {
+    font-size: 22px;
+    margin-top: 20px; 
+    margin-bottom: 0;
+    max-width: 800px;
+}
+       
+.container{
+
+    max-width:1100px;
+    margin:50px auto;
+    padding:20px;
+}
+
+.section{
+    margin-bottom:50px;
+}
+
+.section h2{
+    text-align:center;
+    color:var(--dark);
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    font-size:40px;
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:var(--dark);
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#555;
+    font-size:14px;
+}
+
+.steps{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.step{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-left:5px solid var(--primary);
+    border-radius:8px;
+}
+
+.form-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+input, textarea, select{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:var(--primary);
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.success{
+    display:none;
+    text-align:center;
+    color:green;
+    margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    
+
+    <header id="navbar">
+
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+
+        <nav>
+
+            <a href="index.html">Accueil</a>
+
+            <a href="A propos.html">A propos</a>
+
+            <div class="nav-item-dropdown">
+
+                <a href="services.html">
+                    Services <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li><a href="cartes.html">Cartes et Attestations</a></li>
+
+                    <li><a href="Formation et Appui.html">Formation et Appui</a></li>
+
+                    <li><a href="Registre National.html">Registre National (RNA)</a></li>
+
+                    <li><a href="label.html">Label et Qualité</a></li>
+
+                    <li><a href="Appui.html">Appui aux Coopératives</a></li>
+
+                    <li><a href="participation.html">Participation aux foires</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="nav-item-dropdown">
+
+                <a href="formation.html" class="activeEEE">
+                    Formations <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li class="has-submenu">
+
+                        <a href="#">
+                            Formation Apprentissage
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+
+                        <ul class="sub-menu-side">
+
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="partenariats.html">
+                            Partenariats Professionnels
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <a href="galerie.html">Galerie</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+<div class="heroO">
+<h1>Partenariats de Formation Professionnels</h1>
+<p>Construisons ensemble des opportunités pour les artisans</p>
+</div>
+
+<div class="container">
+
+<div class="section">
+<h2>Nos types de partenariats</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-building"></i>
+<h3>Entreprises</h3>
+<p>Stages, insertion professionnelle et formation pratique des apprenants.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-university"></i>
+<h3>Institutions</h3>
+<p>Collaboration avec établissements et organismes publics ou privés.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-globe"></i>
+<h3>International</h3>
+<p>Programmes d’échange et coopération avec partenaires étrangers.</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Comment devenir partenaire ?</h2>
+
+<div class="steps">
+
+<div class="step">
+<h4>1. Demande</h4>
+<p>Remplir le formulaire de partenariat.</p>
+</div>
+
+<div class="step">
+<h4>2. Étude</h4>
+<p>Analyse de votre demande par notre équipe.</p>
+</div>
+
+<div class="step">
+<h4>3. Validation</h4>
+<p>Signature de la convention de partenariat.</p>
+</div>
+
+<div class="step">
+<h4>4. Lancement</h4>
+<p>Mise en place des actions de formation.</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Demande de partenariat</h2>
+
+<div class="form-box">
+
+<form id="form">
+
+<div class="form-group">
+<input type="text" placeholder="Nom de l’organisation" required>
+</div>
+
+<div class="form-group">
+<input type="text" placeholder="Responsable" required>
+</div>
+
+<div class="form-group">
+<input type="email" placeholder="Email" required>
+</div>
+
+<div class="form-group">
+<input type="text" placeholder="Téléphone" required>
+</div>
+
+<div class="form-group">
+<select required>
+<option value="">Type de partenariat</option>
+<option>Formation</option>
+<option>Stage</option>
+<option>Financement</option>
+</select>
+</div>
+
+<div class="form-group">
+<textarea rows="4" placeholder="Description du partenariat"></textarea>
+</div>
+
+<button type="submit">Envoyer</button>
+
+<div class="success" id="success">
+Demande envoyée avec succès
+</div>
+
+</form>
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("form").addEventListener("submit", function(e){
+e.preventDefault();
+document.getElementById("success").style.display = "block";
+this.reset();
+});
+
+</script>
+
+</body>
+</html>

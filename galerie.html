@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | Chambre d'Artisanat Souss Massa</title>
+     
+<link rel="stylesheet" href="index.css"> 
+<link rel="stylesheet" href="services.css"> 
+<link rel="stylesheet" href="A propos.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #b08d57; 
+            --dark: #222;
+            --light: #f4f4f4;
+            --bg: #fff;
+           --blue: #104e8c;
+             
+
+        }
+
+nav a.activ{
+            color:var(--primary);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            line-height: 1.6;
+        }
+
+       header.scrolled {
+    background: var(--blue);
+}
+
+header.scrolled nav a {
+    color: white;
+}
+
+        .hero-galerie {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url(image/GALER.jpg); 
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-galerie h1 { font-size: 45px; margin-bottom: 10px; }
+
+        /* --- Filtering Section --- */
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 25px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            cursor: pointer;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* --- Gallery Grid (The most important part for many images) --- */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-auto-rows: 250px;
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img { transform: scale(1.15); }
+
+        .item-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: 0.3s;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .gallery-item:hover .item-overlay { opacity: 1; }
+
+      
+        .lightbox {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.9);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .lightbox img { max-width: 90%; max-height: 80%; border: 3px solid white; }
+
+        .close-btn {
+            position: absolute;
+            top: 30px; right: 40px;
+            color: white; font-size: 40px; cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-galerie h1 { font-size: 32px; }
+            .gallery-container { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+        }
+    </style>
+</head>
+
+<body>
+
+    
+
+    <header id="navbar">
+
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+
+        <nav>
+
+            <a href="index.html">Accueil</a>
+
+            <a href="A propos.html">A propos</a>
+
+            <div class="nav-item-dropdown">
+
+                <a href="services.html">
+                    Services <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li><a href="cartes.html">Cartes et Attestations</a></li>
+
+                    <li><a href="Formation et Appui.html">Formation et Appui</a></li>
+
+                    <li><a href="Registre National.html">Registre National (RNA)</a></li>
+
+                    <li><a href="label.html">Label et Qualité</a></li>
+
+                    <li><a href="Appui.html">Appui aux Coopératives</a></li>
+
+                    <li><a href="participation.html">Participation aux foires</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="nav-item-dropdown">
+
+                <a href="formation.html" class="activeEEE">
+                    Formations <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li class="has-submenu">
+
+                        <a href="formation.html">
+                            Formation Apprentissage
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+
+                        <ul class="sub-menu-side">
+
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="partenariats.html">
+                            Partenariats Professionnels
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <a href="galerie.html"class="activ">Galerie</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <div class="hero-galerie">
+        <h1>Galerie d'Artisanat</h1>
+        <p>Héritage et Créativité de la région Souss Massa</p>
+    </div>
+
+    <div class="container">
+        <!-- Buttons to filter images -->
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-target="all">Tout</button>
+            <button class="filter-btn" data-target="poterie">Poterie</button>
+            <button class="filter-btn" data-target="bijoux">Bijoux</button>
+            <button class="filter-btn" data-target="cuir">Cuir</button>
+            <button class="filter-btn" data-target="tapis">Tapis</button>
+        </div>
+
+        <!-- The Gallery: Add as many items as you want -->
+        <div class="gallery-container" id="gallery">
+            
+            <!-- Item 1 -->
+            <div class="gallery-item poterie">
+                <img src="image/Q.jfif" alt="Poterie">
+                <div class="item-overlay"><span>Poterie</span></div>
+            </div>
+            <div class="gallery-item poterie">
+                <img src="image/S.jpeg" alt="Poterie">
+                <div class="item-overlay"><span>Poterie</span></div>
+            </div>
+            <div class="gallery-item poterie">
+                <img src="image/D.webp" alt="Poterie">
+                <div class="item-overlay"><span>Poterie</span></div>
+            </div>
+            <div class="gallery-item poterie">
+                <img src="image/F.jfif" alt="Poterie">
+                <div class="item-overlay"><span>Poterie</span></div>
+            </div>
+            <div class="gallery-item poterie">
+                <img src="image/H.jpg" alt="Poterie">
+                <div class="item-overlay"><span>Poterie</span></div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-item bijoux">
+                <img src="image/A.jfif" alt="Bijoux">
+                <div class="item-overlay"><span>Bijoux</span></div>
+            </div>
+            
+            <div class="gallery-item bijoux">
+                <img src="image/Z.jpg" alt="Bijoux">
+                <div class="item-overlay"><span>Bijoux</span></div>
+            </div>
+            
+            <div class="gallery-item bijoux">
+                <img src="image/E.jpg" alt="Bijoux">
+                <div class="item-overlay"><span>Bijoux</span></div>
+            </div>
+            
+            <div class="gallery-item bijoux">
+                <img src="image/R.webp" alt="Bijoux">
+                <div class="item-overlay"><span>Bijoux</span></div>
+            </div>
+            
+            <div class="gallery-item bijoux">
+                <img src="image/T.jpg" alt="Bijoux">
+                <div class="item-overlay"><span>Bijoux</span></div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-item cuir">
+                <img src="image/cuir.jpg" alt="Cuir">
+                <div class="item-overlay"><span>Maroquinerie</span></div>
+            </div>
+            <div class="gallery-item cuir">
+                <img src="image/5.jpg" alt="Cuir">
+                <div class="item-overlay"><span>Maroquinerie</span></div>
+            </div>
+            <div class="gallery-item cuir">
+                <img src="image/6.jpg" alt="Cuir">
+                <div class="item-overlay"><span>Maroquinerie</span></div>
+            </div>
+            <div class="gallery-item cuir">
+                <img src="image/7.jfif" alt="Cuir">
+                <div class="item-overlay"><span>Maroquinerie</span></div>
+            </div>
+            <div class="gallery-item cuir">
+                <img src="image/8.jpg" alt="Cuir">
+                <div class="item-overlay"><span>Maroquinerie</span></div>
+            </div>
+            <div class="gallery-item cuir">
+                <img src="image/9.jfif" alt="Cuir">
+                <div class="item-overlay"><span>Maroquinerie</span></div>
+            </div>
+
+            <div class="gallery-item tapis">
+                <img src="image/tapiiis.jpg" alt="Tapis">
+                <div class="item-overlay"><span>Tapis</span></div>
+            </div>
+            <div class="gallery-item tapis">
+                <img src="image/tapiiis.jpg" alt="Tapis">
+                <div class="item-overlay"><span>Tapis</span></div>
+            </div>
+
+<div class="gallery-item tapis">
+                <img src="image/1.jpg" alt="Tapis">
+                <div class="item-overlay"><span>Tapis</span></div>
+            </div>
+
+<div class="gallery-item tapis">
+                <img src="image/2.jpg" alt="Tapis">
+                <div class="item-overlay"><span>Tapis</span></div>
+            </div>
+
+<div class="gallery-item tapis">
+                <img src="image/3.webp" alt="Tapis">
+                <div class="item-overlay"><span>Tapis</span></div>
+            </div>
+
+<div class="gallery-item tapis">
+                <img src="image/4.webp" alt="Tapis">
+                <div class="item-overlay"><span>Tapis</span></div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn">&times;</span>
+        <img src="" alt="Preview" id="full-img">
+    </div>
+
+    <script>
+        window.addEventListener("scroll", function () {
+    let header = document.getElementById("navbar");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+
+function reveal() {
+    let reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(el => {
+        let windowHeight = window.innerHeight;
+        let elementTop = el.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) {
+            el.classList.add("active");
+        }
+    });
+}
+window.addEventListener("scroll", function () {
+    let header = document.getElementById("navbar");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const items = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Change active button
+                document.querySelector('.filter-btn.active').classList.remove('active');
+                btn.classList.add('active');
+
+                const target = btn.getAttribute('data-target');
+
+                items.forEach(item => {
+                    if (target === 'all' || item.classList.contains(target)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+       
+        const lightbox = document.getElementById('lightbox');
+        const fullImg = document.getElementById('full-img');
+        const closeBtn = document.querySelector('.close-btn');
+
+        items.forEach(item => {
+            item.addEventListener('click', () => {
+                const imgPath = item.querySelector('img').src;
+                fullImg.src = imgPath;
+                lightbox.style.display = 'flex';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if(e.target !== fullImg) lightbox.style.display = 'none';
+        });
+    </script>
+
+</body>
+</html>

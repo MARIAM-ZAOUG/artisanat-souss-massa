@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Participation aux foires</title>
+  <link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="services.css"> 
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+
+:root{
+    --primary:#d4a373;
+    --dark:#2c3e50;
+    --light:#f8f8f8;
+}
+
+
+.foire-hero{
+
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)),
+    url(image/co.jpeg);
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    position:relative;
+}
+
+.foire-hero-content h1{
+
+    font-size:5rem;
+
+    margin-bottom:20px;
+
+    letter-spacing:2px;
+}
+
+.foire-hero-content p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    font-size:1.3rem;
+}
+
+.hero-btn{
+
+    display:inline-block;
+
+    margin-top:35px;
+
+    padding:16px 38px;
+
+    background:var(--primary);
+
+    color:white;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+
+    background:white;
+
+    color:var(--dark);
+}
+
+/* SECTION */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:100px 0;
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.section-title h2{
+
+    font-size:3rem;
+
+    color:var(--dark);
+
+    margin-bottom:15px;
+}
+
+.section-title p{
+
+    color:#777;
+}
+
+/* EVENTS */
+
+.events{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+}
+
+.event-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.08);
+
+    transition:0.4s;
+}
+
+.event-card:hover{
+
+    transform:translateY(-12px);
+}
+
+.event-image{
+
+    height:250px;
+
+    overflow:hidden;
+}
+
+.event-image img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:0.4s;
+}
+
+.event-card:hover img{
+
+    transform:scale(1.1);
+}
+
+.event-content{
+
+    padding:30px;
+}
+
+.event-date{
+
+    display:inline-block;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:7px 18px;
+
+    border-radius:30px;
+
+    margin-bottom:18px;
+
+    font-size:14px;
+
+    font-weight:bold;
+}
+
+.event-content h3{
+
+    color:var(--dark);
+
+    margin-bottom:15px;
+
+    font-size:1.7rem;
+}
+
+.event-content p{
+
+    color:#666;
+
+    margin-bottom:20px;
+}
+
+.event-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:var(--dark);
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+.event-btn:hover{
+
+    background:var(--primary);
+}
+
+/* GALLERY */
+
+.gallery{
+
+    background:var(--light);
+
+    padding:100px 8%;
+}
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+}
+
+.gallery-grid img{
+
+    width:100%;
+    height:280px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:0.4s;
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.05);
+}
+
+/* STATS */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+    margin-top:70px;
+}
+
+.stat{
+
+    background:white;
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.07);
+}
+
+.stat i{
+
+    font-size:45px;
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+}
+
+.stat h3{
+
+    font-size:2.5rem;
+
+    color:var(--dark);
+}
+
+/* CTA */
+
+.cta{
+
+    background:var(--dark);
+
+    color:white;
+
+    text-align:center;
+
+    padding:100px 20px;
+}
+
+.cta h2{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+}
+
+.cta p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:35px;
+}
+
+.cta button{
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.cta button:hover{
+
+    background:white;
+
+    color:var(--dark);
+}
+
+/* MODAL */
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:9999;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.75);
+
+    overflow:auto;
+
+    padding:40px 0;
+}
+
+.modal-content{
+
+    background:white;
+
+    width:90%;
+    max-width:850px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    animation:popup 0.3s ease;
+}
+
+@keyframes popup{
+
+    from{
+        opacity:0;
+        transform:scale(0.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.close-btn{
+
+    float:right;
+
+    font-size:32px;
+
+    cursor:pointer;
+}
+
+
+
+.form-title{
+
+    text-align:center;
+
+    color:var(--dark);
+
+    margin-bottom:10px;
+}
+
+.form-subtitle{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:35px;
+}
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 8px rgba(212,163,115,0.3);
+}
+
+.full-width{
+    grid-column:1/3;
+}
+
+.submit-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:16px;
+
+    border:none;
+
+    background:var(--dark);
+
+    color:white;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+
+    background:var(--primary);
+}
+
+
+@media(max-width:768px){
+
+    .foire-hero-content h1{
+        font-size:2.8rem;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .full-width{
+        grid-column:auto;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="A propos.html">A propos</a>
+            <div class="nav-item-dropdown">
+                <a href="services.html" class="active">Services <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+    <a href="cartes.html">Cartes et Attestations</a>
+    <a href="Formation et Appui.html">Formation et Appui</a>
+    <a href="Registre National.html">Registre National (RNA)</a>
+     <a href="label.html">
+                    Label et Qualité
+                </a>
+ 
+    <a href="Appui.html">Appui aux Coopératives</a> 
+    <a href="participation.html">Participation aux foires</a>
+</div>
+            </div>
+            <div class="nav-item-dropdown">
+                <a href="formation.html">Formations <i class="fas fa-chevron-down"></i></a>
+                
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="#"> <i class="fas fa-chevron-left"></i> Formation par Apprentissage</a>
+                        <ul class="sub-menu-side">
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="partenariats.html">Partenariats Formations Professionnelles</a></li>
+                </ul>
+            </div>
+
+
+            <a href="galerie.html">Galerie</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+<section class="foire-hero">
+
+<div class="foire-hero-content">
+
+<h1>
+Foires & Expositions
+</h1>
+
+<p>
+Découvrez les événements artisanaux organisés
+pour promouvoir les produits et le savoir-faire
+des artisans de la région Souss Massa.
+</p>
+
+<a href="#events" class="hero-btn">
+Découvrir les événements
+</a>
+
+</div>
+
+</section>
+
+
+<section class="container" id="events">
+
+<div class="section-title">
+
+<h2>
+Événements à venir
+</h2>
+
+<p>
+Participez aux foires artisanales et développez
+votre réseau professionnel.
+</p>
+
+</div>
+
+<div class="events">
+
+<div class="event-card">
+
+<div class="event-image">
+<img src="image/salon ar.jfif">
+</div>
+
+<div class="event-content">
+
+<span class="event-date">
+12 Juin 2026
+</span>
+
+<h3>
+Salon National d’Artisanat
+</h3>
+
+<p>
+Présentation des produits artisanaux
+et rencontres professionnelles.
+</p>
+
+<a href="#"
+class="event-btn">
+
+Voir Plus
+
+</a>
+
+</div>
+
+</div>
+
+<div class="event-card">
+
+<div class="event-image">
+<img src="image/expo.jpg">
+</div>
+
+<div class="event-content">
+
+<span class="event-date">
+03 Juillet 2026
+</span>
+
+<h3>
+Expo Internationale
+</h3>
+
+<p>
+Exposition internationale des créations
+artisanales marocaines.
+</p>
+
+<a href="#"
+class="event-btn">
+
+Voir Plus
+
+</a>
+
+</div>
+
+</div>
+
+<div class="event-card">
+
+<div class="event-image">
+<img src="image/im.jfif">
+</div>
+
+<div class="event-content">
+
+<span class="event-date">
+20 Août 2026
+</span>
+
+<h3>
+Forum des Coopératives
+</h3>
+
+<p>
+Rencontres et échanges entre
+coopératives artisanales.
+</p>
+
+<a href="#"
+class="event-btn">
+
+Voir Plus
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div class="stat">
+
+<i class="fas fa-calendar-check"></i>
+
+<h3>
+25+
+</h3>
+
+<p>
+Événements organisés
+</p>
+
+</div>
+
+<div class="stat">
+
+<i class="fas fa-users"></i>
+
+<h3>
+500+
+</h3>
+
+<p>
+Artisans participants
+</p>
+
+</div>
+
+<div class="stat">
+
+<i class="fas fa-store"></i>
+
+<h3>
+120+
+</h3>
+
+<p>
+Stands artisanaux
+</p>
+
+</div>
+
+<div class="stat">
+
+<i class="fas fa-globe"></i>
+
+<h3>
+10+
+</h3>
+
+<p>
+Pays participants
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+<div class="section-title">
+
+<h2>
+Galerie des Événements
+</h2>
+
+<p>
+Moments forts des foires et expositions artisanales.
+</p>
+
+</div>
+
+<div class="gallery-grid">
+
+<img src="image/so.png">
+
+<img src="image/soss.jpg">
+
+<img src="image/sous.webp">
+
+<img src="image/Salon Régional de l’Economie Sociale à Agadir..avif">
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>
+Participer à une Foire
+</h2>
+
+<p>
+Inscrivez-vous pour participer aux prochaines
+manifestations artisanales.
+</p>
+
+<button onclick="openModal()">
+Faire une Demande
+</button>
+
+</section>
+
+<!-- MODAL -->
+
+<div class="modal" id="foireModal">
+
+<div class="modal-content">
+
+<span class="close-btn"
+onclick="closeModal()">
+
+&times;
+
+</span>
+
+<h2 class="form-title">
+Inscription à une Foire
+</h2>
+
+<p class="form-subtitle">
+Merci de remplir les informations suivantes.
+</p>
+
+<form id="foireForm">
+
+<div class="form-grid">
+
+<div class="form-group">
+<input type="text"
+placeholder="Nom complet*"
+required>
+</div>
+
+<div class="form-group">
+<input type="text"
+placeholder="Entreprise / Coopérative*"
+required>
+</div>
+
+<div class="form-group">
+<input type="email"
+placeholder="Adresse Email*"
+required>
+</div>
+
+<div class="form-group">
+<input type="tel"
+placeholder="Téléphone*"
+required>
+</div>
+
+<div class="form-group">
+
+<select required>
+
+<option value="">
+Choisir un événement*
+</option>
+
+<option>
+Salon National
+</option>
+
+<option>
+Expo Internationale
+</option>
+
+<option>
+Forum Coopératives
+</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+<input type="text"
+placeholder="Ville*"
+required>
+</div>
+
+<div class="form-group full-width">
+
+<textarea rows="5"
+placeholder="Description des produits"></textarea>
+
+</div>
+
+</div>
+
+<button type="submit"
+class="submit-btn">
+
+Envoyer la Demande
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section about">
+            <img src="image/logo.jpeg" alt="Chambre Artisanat" class="footer-logo"> <p> La Chambre Artisanale de la Région Souss-Massa est une institution publique au service de l'artisan. Elle vise à développer le secteur et à préserver le patrimoine culturel.</p>
+           
+        </div>
+
+        <div class="footer-section links">
+            <h3>Liens Utiles</h3>
+            <ul>
+                <li><a href="https://mtaess.gov.ma/fr/artisanat/strategie-de-lartisanat/" target="_blank">Stratégie Nationale</a></li>
+                <li><a href="https://www.soussmassa.ma/fr/chambre-d%E2%80%99artisanat" target="_blank">Région Souss Massa</a></li>
+                <li><a href="https://carfm.ma/?lang=fr" target="_blank">CARFM</a></li>
+                <li><a href="#">Annuaire des Artisans</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section contact">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Avenue Mohammed V, Agadir, Maroc</p>
+            <p><i class="fas fa-phone"></i> +212 528 84 00 00</p>
+            <p><i class="fas fa-envelope"></i> contact@chambre-artisanat.ma</p>
+             <div class="social-links">
+                <a href="https://www.facebook.com/CA.RegionSoussMassa/" target="_blank">
+    <i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://www.instagram.com/chambre_artisanat_souss_massa?igsh=MWtwbjZtZDhhNWJwdg==" target="_blank">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.youtube.com/@nom_de_la_chaine" target="_blank">
+    <i class="fab fa-youtube"></i>
+</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Chambre d'Artisanat Souss Massa - Tous droits réservés.</p>
+    </div>
+</footer>
+
+<script>
+
+function openModal(){
+
+document.getElementById("foireModal")
+.style.display = "block";
+
+}
+
+function closeModal(){
+
+document.getElementById("foireModal")
+.style.display = "none";
+
+}
+
+window.onclick = function(e){
+
+let modal =
+document.getElementById("foireModal");
+
+if(e.target == modal){
+
+modal.style.display = "none";
+
+}
+
+}
+
+document.getElementById("foireForm")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert(
+"Votre demande a été envoyée avec succès !"
+);
+
+closeModal();
+
+});
+
+</script>
+
+</body>
+</html>

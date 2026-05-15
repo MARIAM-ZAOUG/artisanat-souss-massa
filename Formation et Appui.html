@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation et Appui - Chambre d'Artisanat Souss Massa</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #d4a373;
+            --secondary-color: #2c3e50;
+        }
+
+        .formation-hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(image/HARFA.png); 
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            margin-bottom: 50px;
+            height: 610px;
+            width: 1400px;
+        }
+        .containerA h1{
+            margin-top: 200px;
+        }
+        .containerA p{
+            margin-top: 230px;
+        }
+        .formation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .formation-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        .formation-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .formation-content {
+            padding: 25px;
+        }
+
+        .formation-tag {
+            background: var(--primary-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .formation-content h3 {
+            margin: 15px 0;
+            color: var(--secondary-color);
+            font-size: 1.4rem;
+        }
+
+        .formation-content ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .formation-content ul li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #555;
+        }
+
+        .formation-content ul li i {
+            color: #27ae60;
+        }
+
+        .appui-section {
+            background: #fdfaf5;
+            padding: 60px 40px;
+            border-radius: 20px;
+            margin-top: 40px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .appui-text { flex: 1; min-width: 300px; }
+        .appui-text h2 { color: var(--secondary-color); margin-bottom: 20px; }
+        
+        .btn-register {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+            margin-top: 50px;
+        }
+
+        .btn-register:hover {
+            background: var(--primary-color);
+        }
+       .modal{
+            width: 500px;
+            height: 500px;
+            margin-left: 330px;
+        }
+    </style>
+</head><body>
+
+    <header id="navbar">
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="A propos.html">A propos</a>
+            <div class="nav-item-dropdown">
+                <a href="services.html" class="active">Services <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+    <a href="cartes.html">Cartes et Attestations</a>
+    <a href="Formation et Appui.html">Formation et Appui</a>
+    <a href="Registre National.html">Registre National (RNA)</a>
+     <a href="label.html">
+                    Label et Qualité
+                </a>
+ 
+    <a href="Appui.html">Appui aux Coopératives</a> 
+    <a href="participation.html">Participation aux foires</a>
+</div>
+            </div>
+            <div class="nav-item-dropdown">
+                <a href="formation.html" >Formations <i class="fas fa-chevron-down"></i></a>
+                
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="#"> <i class="fas fa-chevron-left"></i> Formation par Apprentissage</a>
+                        <ul class="sub-menu-side">
+                            <li><a href="pré-ins.html">Pré-Inscription</a></li>
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="partenariats.html">Partenariats Formations Professionnelles</a></li>
+                </ul>
+            </div>
+
+            <a href="galerie.html">Galerie</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <div class="formation-hero">
+        <div class="containerA">
+            <h1>Formation & Développement des Compétences</h1>
+            <p>Investissez dans votre savoir-faire pour valoriser l'artisanat marocain.</p>
+        </div>
+    </div>
+
+    <section class="container">
+        <div class="formation-grid">
+            
+            <div class="formation-card">
+                <div class="formation-content">
+                    <span class="formation-tag">Apprentissage</span>
+                    <h3>Formation par Apprentissage</h3>
+                    <p>Pour les jeunes souhaitant apprendre un métier d'artisanat directement chez un maître artisan.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> 80% Pratique en atelier</li>
+                        <li><i class="fas fa-check-circle"></i> 20% Cours théoriques</li>
+                        <li><i class="fas fa-check-circle"></i> Diplôme reconnu</li>
+                    </ul>
+                    
+<button class="btn-view" onclick="openModal('modalApprentissage')">
+    En savoir plus
+</button>
+
+
+                </div>
+            </div>
+
+            
+            <div class="formation-card">
+                <div class="formation-content">
+                    <span class="formation-tag">Continu</span>
+                    <h3>Formation Continue</h3>
+                    <p>Destinée aux artisans en exercice pour améliorer leurs techniques et s'adapter au marché.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Nouvelles technologies</li>
+                        <li><i class="fas fa-check-circle"></i> Gestion d'entreprise</li>
+                        <li><i class="fas fa-check-circle"></i> Design et Innovation</li>
+                    </ul>
+                    
+<button class="btn-view" onclick="openModal('modalContinue')">
+    En savoir plus
+</button>
+
+                </div>
+            </div>
+
+           
+            <div class="formation-card">
+                <div class="formation-content">
+                    <span class="formation-tag">Appui</span>
+                    <h3>Appui Technique & Conseil</h3>
+                    <p>Accompagnement personnalisé pour résoudre des problèmes techniques ou de production.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Diagnostic technique</li>
+                        <li><i class="fas fa-check-circle"></i> Amélioration de la qualité</li>
+                        <li><i class="fas fa-check-circle"></i> Normes de sécurité</li>
+                    </ul>
+                   
+<button class="btn-view" onclick="openModal('modalAppui')">
+    En savoir plus
+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="appui-section">
+            <div class="appui-text">
+                <h2>Besoin d'un accompagnement spécifique ?</h2>
+                <p>La Chambre d'Artisanat Souss Massa propose des sessions de coaching pour la création de coopératives et le montage de dossiers de financement.</p>
+               <button class="btn-register" onclick="openModal('modalInscription')">S'inscrire à une session</button>
+            </div>
+            <div class="appui-icon">
+                <i class="fas fa-graduation-cap style" style="font-size: 100px; color: var(--primary-color); opacity: 0.5;"></i>
+            </div>
+        </div>
+    </section>
+
+<div id="modalApprentissage" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modalApprentissage')">&times;</span>
+
+        <h2 style="color: var(--secondary-color);">
+            Formation par Apprentissage
+        </h2>
+
+        <p>
+            Cette formation permet aux jeunes d’apprendre un métier artisanal
+            directement dans un atelier professionnel avec un maître artisan.
+        </p>
+
+        <ul style="text-align:left; margin-top:20px;">
+            <li><strong>Durée :</strong> 6 à 24 mois</li>
+            <li><strong>Pratique :</strong> 80% en atelier</li>
+            <li><strong>Théorie :</strong> 20% cours techniques</li>
+            <li><strong>Diplôme :</strong> Certificat reconnu</li>
+            <li><strong>Objectif :</strong> Intégration professionnelle</li>
+        </ul>
+    </div>
+</div>
+
+
+<div id="modalContinue" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modalContinue')">&times;</span>
+
+        <h2 style="color: var(--secondary-color);">
+            Formation Continue
+        </h2>
+
+        <p>
+            Programme destiné aux artisans professionnels souhaitant améliorer
+            leurs compétences et développer leurs activités.
+        </p>
+
+        <ul style="text-align:left; margin-top:20px;">
+            <li><strong>Modules :</strong> Gestion, Marketing, Innovation</li>
+            <li><strong>Technologies :</strong> Outils numériques modernes</li>
+            <li><strong>Design :</strong> Création et modernisation</li>
+            <li><strong>Public :</strong> Artisans et coopératives</li>
+            <li><strong>Avantage :</strong> Adaptation au marché actuel</li>
+        </ul>
+    </div>
+</div>
+
+
+<div id="modalAppui" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modalAppui')">&times;</span>
+
+        <h2 style="color: var(--secondary-color);">
+            Appui Technique & Conseil
+        </h2>
+
+        <p>
+            Service d’accompagnement technique pour améliorer la qualité de
+            production et résoudre les problèmes techniques des artisans.
+        </p>
+
+        <ul style="text-align:left; margin-top:20px;">
+            <li><strong>Diagnostic :</strong> Analyse des besoins</li>
+            <li><strong>Qualité :</strong> Contrôle et amélioration</li>
+            <li><strong>Sécurité :</strong> Respect des normes</li>
+            <li><strong>Conseil :</strong> Solutions personnalisées</li>
+            <li><strong>Accompagnement :</strong> Suivi professionnel</li>
+        </ul>
+    </div>
+</div>
+
+<div id="modalInscription" class="modal">
+
+    <div class="modal-content inscription-modal">
+
+        <span class="close-btn"
+              onclick="closeModal('modalInscription')">
+              &times;
+        </span>
+
+        <h2 class="form-title">
+            Inscription à une Session de Formation
+        </h2>
+
+        <p class="form-subtitle">
+            Merci de remplir les champs ci-dessous.
+        </p>
+
+        <form id="regForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Nom*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Prénom*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="date"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel"
+                           placeholder="Téléphone*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Niveau Scolaire*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email"
+                           placeholder="Adresse Electronique*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Adresse">
+                </div>
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Métier demandé*"
+                           required>
+                </div>
+
+            </div>
+
+            <div class="form-group full-width">
+
+                <select required>
+
+                    <option value="">
+                        Centre de formation*
+                    </option>
+
+                    <option>
+                        Agadir
+                    </option>
+
+                    <option>
+                        Inezgane
+                    </option>
+
+                    <option>
+                        Taroudant
+                    </option>
+
+                    <option>
+                        Tiznit
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group full-width">
+
+                <textarea placeholder="Message"
+                          rows="5"></textarea>
+
+            </div>
+
+            <button type="submit"
+                    class="btn-submit">
+
+                    Envoyer la Demande
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+
+function openModal(id){
+    document.getElementById(id).style.display = "block";
+}
+
+function closeModal(id){
+    document.getElementById(id).style.display = "none";
+}
+
+window.onclick = function(event){
+
+    let modals = document.querySelectorAll('.modal');
+
+    modals.forEach(function(modal){
+
+        if(event.target === modal){
+            modal.style.display = "none";
+        }
+
+    });
+
+}
+
+document.getElementById('regForm').onsubmit = function(e){
+
+    e.preventDefault();
+
+    alert("Merci ! Votre demande d'inscription a été reçue.");
+
+    closeModal('modalInscription');
+
+}
+
+function openModal(id){
+
+    document.getElementById(id).style.display = "flex";
+
+}
+
+function closeModal(id){
+
+    document.getElementById(id).style.display = "none";
+
+}
+
+window.addEventListener("click", function(e){
+
+    let modals = document.querySelectorAll(".modal");
+
+    modals.forEach(function(modal){
+
+        if(e.target === modal){
+
+            modal.style.display = "none";
+
+        }
+
+    });
+
+});
+
+document.getElementById("regForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Merci ! Votre demande a été envoyée avec succès.");
+
+    closeModal("modalInscription");
+
+});
+
+
+</script>
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section about">
+            <img src="image/logo.jpeg" alt="Chambre Artisanat" class="footer-logo"> <p> La Chambre Artisanale de la Région Souss-Massa est une institution publique au service de l'artisan. Elle vise à développer le secteur et à préserver le patrimoine culturel.</p>
+           
+        </div>
+
+        <div class="footer-section links">
+            <h3>Liens Utiles</h3>
+            <ul>
+                <li><a href="https://mtaess.gov.ma/fr/artisanat/strategie-de-lartisanat/" target="_blank">Stratégie Nationale</a></li>
+                <li><a href="https://www.soussmassa.ma/fr/chambre-d%E2%80%99artisanat" target="_blank">Région Souss Massa</a></li>
+                <li><a href="https://carfm.ma/?lang=fr" target="_blank">CARFM</a></li>
+                <li><a href="#">Annuaire des Artisans</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section contact">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Avenue Mohammed V, Agadir, Maroc</p>
+            <p><i class="fas fa-phone"></i> +212 528 84 00 00</p>
+            <p><i class="fas fa-envelope"></i> contact@chambre-artisanat.ma</p>
+             <div class="social-links">
+                <a href="https://www.facebook.com/CA.RegionSoussMassa/" target="_blank">
+    <i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://www.instagram.com/chambre_artisanat_souss_massa?igsh=MWtwbjZtZDhhNWJwdg==" target="_blank">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.youtube.com/@nom_de_la_chaine" target="_blank">
+    <i class="fab fa-youtube"></i>
+</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Chambre d'Artisanat Souss Massa - Tous droits réservés.</p>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Appui aux Coopératives</title>
+  <link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="services.css"> 
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+:root{
+    --primary-color:#d4a373;
+    --secondary-color:#2c3e50;
+}
+
+ nav a.active{
+            color:var(--primary);
+        }
+
+.coop-hero{
+
+    min-height:85vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65),
+    rgba(0,0,0,0.65)),
+    url(image/appui.jpeg);
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:40px;
+}
+
+.hero-content h1{
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+.hero-content p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    font-size:1.2rem;
+}
+
+.hero-btn{
+
+    display:inline-block;
+
+    margin-top:35px;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+
+    background:white;
+
+    color:var(--secondary-color);
+}
+
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:90px 0;
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.section-title h2{
+
+    font-size:2.8rem;
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+}
+
+.section-title p{
+
+    color:#777;
+}
+
+.coop-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+}
+
+.coop-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.coop-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.coop-card i{
+
+    font-size:50px;
+
+    color:var(--primary-color);
+
+    margin-bottom:20px;
+}
+
+.coop-card h3{
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+}
+
+
+
+.steps{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-top:60px;
+}
+
+.step{
+
+    background:#faf7f2;
+
+    padding:30px;
+
+    border-left:5px solid var(--primary-color);
+
+    border-radius:15px;
+}
+
+.step span{
+
+    font-size:40px;
+
+    color:var(--primary-color);
+
+    font-weight:bold;
+}
+
+
+
+.benefits{
+
+    background:#f8f8f8;
+
+    padding:90px 8%;
+}
+
+.benefit-list{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.benefit{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.benefit i{
+
+    color:green;
+
+    margin-right:10px;
+}
+
+
+
+.cta{
+
+    background:var(--secondary-color);
+
+    color:white;
+
+    text-align:center;
+
+    padding:90px 20px;
+}
+
+.cta h2{
+
+    font-size:2.7rem;
+
+    margin-bottom:20px;
+}
+
+.cta p{
+
+    margin-bottom:30px;
+}
+
+.cta button{
+
+    background:var(--primary-color);
+
+    border:none;
+
+    padding:15px 35px;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.cta button:hover{
+
+    background:white;
+
+    color:var(--secondary-color);
+}
+
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:9999;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.7);
+
+    overflow-y:auto;
+
+    padding:40px 0;
+}
+
+.modal-content{
+
+    background:white;
+
+    width:90%;
+    max-width:850px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    animation:popup 0.3s ease;
+}
+
+@keyframes popup{
+
+    from{
+        opacity:0;
+        transform:scale(0.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.close-btn{
+
+    float:right;
+
+    font-size:30px;
+
+    cursor:pointer;
+}
+
+
+
+.form-title{
+
+    color:var(--secondary-color);
+
+    margin-bottom:10px;
+
+    text-align:center;
+}
+
+.form-subtitle{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:35px;
+}
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+
+    border-color:var(--primary-color);
+
+    box-shadow:0 0 8px rgba(212,163,115,0.3);
+}
+
+.full-width{
+    grid-column:1/3;
+}
+
+.submit-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:16px;
+
+    border:none;
+
+    background:var(--secondary-color);
+
+    color:white;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+
+    background:var(--primary-color);
+}
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .full-width{
+        grid-column:auto;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">
+            <img src="image/logo.jpeg" alt="logo">
+        </div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="A propos.html">A propos</a>
+            <div class="nav-item-dropdown">
+                <a href="services.html" class="active">Services <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+    <a href="cartes.html">Cartes et Attestations</a>
+    <a href="Formation et Appui.html">Formation et Appui</a>
+    <a href="Registre National.html">Registre National (RNA)</a>
+     <a href="label.html">
+                    Label et Qualité
+                </a>
+ 
+    <a href="Appui.html">Appui aux Coopératives</a> 
+    <a href="participation.html">Participation aux foires</a>
+</div>
+            </div>
+            <div class="nav-item-dropdown">
+                <a href="formation.html" >Formations <i class="fas fa-chevron-down"></i></a>
+                
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="formation.html"> <i class="fas fa-chevron-left"></i> Formation par Apprentissage</a>
+                        <ul class="sub-menu-side">
+                            <li><a href="partenariats.html">Pré-Inscription</a></li>
+                            <li><a href="condition.html">Conditions d'accès</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="partenariats.html">Partenariats Formations Professionnelles</a></li>
+                </ul>
+            </div>
+
+
+            <a href="galerie.html">Galerie</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+
+
+<section class="coop-hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Appui aux Coopératives
+        </h1>
+
+        <p>
+            Accompagnement des coopératives artisanales
+            pour développer leurs activités, améliorer
+            leur gestion et renforcer leur présence
+            sur le marché.
+        </p>
+
+        <a href="#services"
+           class="hero-btn">
+
+           Découvrir le Service
+
+        </a>
+
+    </div>
+
+</section>
+
+<section class="container" id="services">
+
+    <div class="section-title">
+
+        <h2>
+            Nos Services d’Accompagnement
+        </h2>
+
+        <p>
+            Des solutions adaptées pour soutenir
+            les coopératives artisanales.
+        </p>
+
+    </div>
+
+    <div class="coop-grid">
+
+        <div class="coop-card">
+
+            <i class="fas fa-users"></i>
+
+            <h3>
+                Création de Coopératives
+            </h3>
+
+            <p>
+                Assistance dans les démarches de création
+                et d’organisation des coopératives.
+            </p>
+
+        </div>
+
+        <div class="coop-card">
+
+            <i class="fas fa-chart-line"></i>
+
+            <h3>
+                Développement des Activités
+            </h3>
+
+            <p>
+                Conseils en gestion, commercialisation
+                et développement des projets artisanaux.
+            </p>
+
+        </div>
+
+        <div class="coop-card">
+
+            <i class="fas fa-handshake"></i>
+
+            <h3>
+                Partenariats & Financement
+            </h3>
+
+            <p>
+                Orientation vers les programmes
+                de financement et partenaires.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="container">
+
+    <div class="section-title">
+
+        <h2>
+            Étapes d’Accompagnement
+        </h2>
+
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+
+            <span>1</span>
+
+            <h3>
+                Analyse des Besoins
+            </h3>
+
+            <p>
+                Étude des besoins et objectifs
+                de la coopérative.
+            </p>
+
+        </div>
+
+        <div class="step">
+
+            <span>2</span>
+
+            <h3>
+                Orientation
+            </h3>
+
+            <p>
+                Proposition de solutions adaptées
+                aux projets artisanaux.
+            </p>
+
+        </div>
+
+        <div class="step">
+
+            <span>3</span>
+
+            <h3>
+                Formation
+            </h3>
+
+            <p>
+                Sessions de formation et accompagnement.
+            </p>
+
+        </div>
+
+        <div class="step">
+
+            <span>4</span>
+
+            <h3>
+                Suivi
+            </h3>
+
+            <p>
+                Suivi et amélioration continue
+                des activités.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="benefits">
+
+    <div class="section-title">
+
+        <h2>
+            Avantages
+        </h2>
+
+    </div>
+
+    <div class="benefit-list">
+
+        <div class="benefit">
+            <p>
+                <i class="fas fa-check-circle"></i>
+                Développement des compétences
+            </p>
+        </div>
+
+        <div class="benefit">
+            <p>
+                <i class="fas fa-check-circle"></i>
+                Accès aux programmes de financement
+            </p>
+        </div>
+
+        <div class="benefit">
+            <p>
+                <i class="fas fa-check-circle"></i>
+                Renforcement des activités artisanales
+            </p>
+        </div>
+
+        <div class="benefit">
+            <p>
+                <i class="fas fa-check-circle"></i>
+                Promotion des produits artisanaux
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="cta">
+
+    <h2>
+        Demander un Accompagnement
+    </h2>
+
+    <p>
+        Contactez-nous pour développer votre coopérative artisanale.
+    </p>
+
+    <button onclick="openModal()">
+        Faire une Demande
+    </button>
+
+</section>
+
+
+
+<div class="modal" id="coopModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+              onclick="closeModal()">
+
+              &times;
+
+        </span>
+
+        <h2 class="form-title">
+            Demande d’Accompagnement
+        </h2>
+
+        <p class="form-subtitle">
+            Merci de remplir les informations suivantes.
+        </p>
+
+        <form id="coopForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Nom de la Coopérative*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Responsable*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email"
+                           placeholder="Adresse Email*"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel"
+                           placeholder="Téléphone*"
+                           required>
+                </div>
+
+                <div class="form-group">
+
+                    <select required>
+
+                        <option value="">
+                            Type d’accompagnement*
+                        </option>
+
+                        <option>
+                            Création
+                        </option>
+
+                        <option>
+                            Formation
+                        </option>
+
+                        <option>
+                            Financement
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <input type="text"
+                           placeholder="Ville*"
+                           required>
+                </div>
+
+                <div class="form-group full-width">
+
+                    <textarea rows="5"
+                    placeholder="Description du projet"></textarea>
+
+                </div>
+
+            </div>
+
+            <button type="submit"
+                    class="submit-btn">
+
+                    Envoyer la Demande
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section about">
+            <img src="image/logo.jpeg" alt="Chambre Artisanat" class="footer-logo"> <p> La Chambre Artisanale de la Région Souss-Massa est une institution publique au service de l'artisan. Elle vise à développer le secteur et à préserver le patrimoine culturel.</p>
+           
+        </div>
+
+        <div class="footer-section links">
+            <h3>Liens Utiles</h3>
+            <ul>
+                <li><a href="https://mtaess.gov.ma/fr/artisanat/strategie-de-lartisanat/" target="_blank">Stratégie Nationale</a></li>
+                <li><a href="https://www.soussmassa.ma/fr/chambre-d%E2%80%99artisanat" target="_blank">Région Souss Massa</a></li>
+                <li><a href="https://carfm.ma/?lang=fr" target="_blank">CARFM</a></li>
+                <li><a href="#">Annuaire des Artisans</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section contact">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Avenue Mohammed V, Agadir, Maroc</p>
+            <p><i class="fas fa-phone"></i> +212 528 84 00 00</p>
+            <p><i class="fas fa-envelope"></i> contact@chambre-artisanat.ma</p>
+             <div class="social-links">
+                <a href="https://www.facebook.com/CA.RegionSoussMassa/" target="_blank">
+    <i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://www.instagram.com/chambre_artisanat_souss_massa?igsh=MWtwbjZtZDhhNWJwdg==" target="_blank">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.youtube.com/@nom_de_la_chaine" target="_blank">
+    <i class="fab fa-youtube"></i>
+</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Chambre d'Artisanat Souss Massa - Tous droits réservés.</p>
+    </div>
+</footer>
+<script>
+
+function openModal(){
+
+    document.getElementById("coopModal")
+    .style.display = "block";
+
+}
+
+function closeModal(){
+
+    document.getElementById("coopModal")
+    .style.display = "none";
+
+}
+
+window.onclick = function(e){
+
+    let modal =
+    document.getElementById("coopModal");
+
+    if(e.target == modal){
+
+        modal.style.display = "none";
+
+    }
+
+}
+
+document.getElementById("coopForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert(
+    "Votre demande a été envoyée avec succès !"
+    );
+
+    closeModal();
+
+});
+
+</script>
+
+</body>
+</html>
